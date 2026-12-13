@@ -2,3 +2,4 @@ Git Repository History Audit
 This repository demonstrates Git history tracking.
 Repository: Experiment7
 Purpose: Audit repository history and accountability
+Commands: git log, git show, git blame
